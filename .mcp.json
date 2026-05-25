@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "n8n-mcp": {
+      "command": "npx",
+      "args": ["n8n-mcp"],
+      "env": {
+        "MCP_MODE": "stdio",
+        "LOG_LEVEL": "error",
+        "DISABLE_CONSOLE_OUTPUT": "true",
+        "N8N_API_URL": "https://whatsapp-n8n.3fnehl.easypanel.host",
+        "N8N_API_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhZjY3N2I5OS01MTkwLTQ3MjktYWFmZi0xNmY4N2ZkZGI4NjUiLCJpc3MiOiJuOG4iLCJhdWQiOiJwdWJsaWMtYXBpIiwiaWF0IjoxNzcyMDcwOTE2fQ.71k9g1FQoVSt2wPdNQWY6ziY3lFPiCjQqtMvLHN2HF4",
+        "WEBHOOK_SECURITY_MODE": "moderate"
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m venv venv)",
+      "Bash(curl -s -X POST https://whatsapp-n8n.3fnehl.easypanel.host/webhook/barberia-whatsapp -H 'Content-Type: application/json' -d '{\"data\":{\"key\":{\"remoteJid\":\"573001234567@s.whatsapp.net\"},\"pushName\":\"TestUser\",\"message\":{\"conversation\":\"Quiero una cita\"}}}')"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "n8n-mcp"
+  ],
+  "enableAllProjectMcpServers": true
+}
