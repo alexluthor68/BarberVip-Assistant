@@ -1,0 +1,15 @@
+# Entorno virtual de Python (pesa mucho y no se sube)
+venv/
+.venv/
+env/
+
+# Archivos de configuración de Claude
+.claude/
+
+# Archivos del sistema y cachés
+__pycache__/
+*.pyc
+.DS_Store
+
+# Archivos de variables de entorno (por si creas uno con tus API keys privadas)
+.env
